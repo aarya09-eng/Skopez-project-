@@ -1,0 +1,132 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.App--store {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+.App--admin {
+  background-color: var(--admin-bg);
+  color: var(--admin-text);
+}
+
+/* Toast Notification Stack */
+.shopez-toast-stack {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 360px;
+}
+
+.shopez-toast {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 0.9rem;
+  font-weight: 500;
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.24);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  animation: shopezToastIn 0.22s ease-out;
+}
+
+.shopez-toast--success .shopez-toast__dot {
+  background-color: #10b981;
+}
+
+.shopez-toast--error .shopez-toast__dot {
+  background-color: #ef4444;
+}
+
+.shopez-toast--info .shopez-toast__dot {
+  background-color: #6366f1;
+}
+
+.shopez-toast__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.shopez-toast__msg {
+  flex: 1;
+}
+
+.shopez-toast__close {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+.shopez-toast__close:hover {
+  color: #ffffff;
+}
+
+@keyframes shopezToastIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Shared Status Pill */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  letter-spacing: 0.01em;
+}
+
+.status-pill--placed {
+  background: #eef2ff;
+  color: #4338ca;
+}
+
+.status-pill--transit {
+  background: #fffbeb;
+  color: #b45309;
+}
+
+.status-pill--delivered {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.status-pill--cancelled {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+@media (max-width: 640px) {
+  .shopez-toast-stack {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+}

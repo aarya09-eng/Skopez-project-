@@ -1,0 +1,145 @@
+.all-users-page {
+  min-height: calc(100vh - 70px);
+  background: var(--admin-bg);
+  color: var(--admin-text);
+  padding: 36px 0 64px;
+}
+
+.all-users-shell {
+  width: min(1240px, 94%);
+  margin: 0 auto;
+}
+
+.all-users-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.all-users-header span {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #fb923c;
+}
+
+.all-users-header h3 {
+  margin: 4px 0 0;
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+.admin-search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--admin-surface);
+  border: 1px solid var(--admin-border-strong);
+  border-radius: 999px;
+  padding: 8px 16px;
+  min-width: 280px;
+}
+
+.admin-search-box svg {
+  color: var(--admin-text-muted);
+}
+
+.admin-search-box input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #f8fafc;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.user-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.user-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: var(--admin-surface);
+  border: 1px solid var(--admin-border-strong);
+  border-radius: var(--radius-lg);
+  padding: 18px 22px;
+}
+
+.user-card__identity {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.user-card__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #ffffff;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.user-card__identity h5 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.user-card__identity p {
+  margin: 2px 0 0;
+  font-size: 0.84rem;
+  color: var(--admin-text-muted);
+}
+
+.user-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.user-card__meta span {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--admin-text-muted);
+}
+
+.user-card__meta p {
+  margin: 3px 0 0;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.user-card__meta p.mono {
+  font-family: monospace;
+  font-size: 0.8rem;
+  color: #cbd5e1;
+}
+
+.admin-list-empty {
+  background: var(--admin-surface);
+  border: 1px dashed var(--admin-border-strong);
+  border-radius: var(--radius-lg);
+  padding: 48px 24px;
+  text-align: center;
+  color: var(--admin-text-muted);
+}
